@@ -33,7 +33,6 @@ _In this section, provide the details related to you conceptual information. Thi
       </a>
 </div>
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/Z-vZuBX0Cmk" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 ### _Example_
 _In this section, provide an example of the conceptual information that you plan to provide. A specific expample often helps your users to understand a concept better._
