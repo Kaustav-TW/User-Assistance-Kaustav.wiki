@@ -14,7 +14,7 @@ Here you can find a set of example pages. You can use them as guidance on how to
 # Templates
 To make your work easier, there are several templates that represent the different information types that you can use to write your software documentation. When writing your pages, make sure you keep different types of information clearly separated. This means that you use:
 | Information Type | Description |
-| ---- | ---
+| --- | ---
 | Concept | Use it to provide conceptual information, which answers the question "What is this?" |
 | Task | Use it to provide instructional information, which answers the question "How to do this?" |
 | Reference | Use it to provide additional information, such as a table with reference values or other relevant information |
