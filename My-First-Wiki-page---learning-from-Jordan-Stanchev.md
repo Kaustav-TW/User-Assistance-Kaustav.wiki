@@ -27,8 +27,8 @@ _In this section, provide the details related to you conceptual information. Thi
 ![Structured Authoring Example](https://github.com/Kaustav-TW/User-Assistance-Kaustav/blob/main/Structured%20Authoring%20Example.PNG)
 
 <div align="left">
-      <a href="https://www.youtube.com/watch?v=Z-vZuBX0Cmk&ab_channel=JordanStanchev">
-         <img src="https://www.youtube.com/watch?v=Z-vZuBX0Cmk&ab_channel=JordanStanchev/0.jpg" style="width:100%;">
+      <a href="https://www.youtube.com/watch?v=Z-vZuBX0Cmk">
+         <img src="https://www.youtube.com/watch?v=Z-vZuBX0Cmk/0.jpg" style="width:100%;">
       </a>
 </div>
 
