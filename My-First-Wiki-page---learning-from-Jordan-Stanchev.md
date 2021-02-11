@@ -32,8 +32,6 @@ _In this section, provide the details related to you conceptual information. Thi
       </a>
 </div>
 
-<iframe frameborder="0" scrolling="no" allowfullscreen="" height="937" src="https://www.youtube.com/embed/DqX3PIqGAX8?wmode=opaque"
- width="1250"></iframe>
 
 ### _Example_
 _In this section, provide an example of the conceptual information that you plan to provide. A specific expample often helps your users to understand a concept better._
