@@ -26,8 +26,11 @@ _In this section, provide the details related to you conceptual information. Thi
 
 ![Structured Authoring Example](https://github.com/Kaustav-TW/User-Assistance-Kaustav/blob/main/Structured%20Authoring%20Example.PNG)
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/Z-vZuBX0Cmk" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-
+<div align="left">
+      <a href="https://www.youtube.com/watch?v=Z-vZuBX0Cmk">
+         <img src="https://img.youtube.com/vi/Z-vZuBX0Cmk/0.jpg" style="width:100%;">
+      </a>
+</div>
 
 ### _Example_
 _In this section, provide an example of the conceptual information that you plan to provide. A specific expample often helps your users to understand a concept better._
