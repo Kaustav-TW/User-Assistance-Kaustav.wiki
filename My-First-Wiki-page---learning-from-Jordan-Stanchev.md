@@ -12,4 +12,9 @@ To make your work easier, there are several templates that represent the differe
 | --- | ---
 | Concept | Use it to provide conceptual information, which answers the question "What is this?" |
 | Task | Use it to provide instructional information, which answers the question "How to do this?" |
-
+| Reference | Use it to provide additional information, such as a table with reference values or other relevant information |
+## Concept
+### Summary
+_In this section, provide brief summary of the conceptual information that you plan to provide. This should allow users to understand what they will find in this page._
+### Detailed Overview
+_In this section, provide the details related to you conceptual information. This should allow users to deep dive into understanding the concept
